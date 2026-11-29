@@ -2,6 +2,9 @@ body {
   margin: auto;
   max-width: 980px;
   font-family: sans-serif;
+  box-sizing: border-box;
+  padding-left: 16px;
+  padding-right: 16px;
 }
 .text {
   line-height: 20px;
@@ -31,7 +34,7 @@ nav {
 }
 .link {
     text-decoration: none;
-    color: #cfccd0;
+    color: #767676;
 }
 .current {
     color: black;
@@ -41,7 +44,7 @@ nav {
 	color: #676664;
 }
 .link:hover {
-	color:  #676664;
+	color: #333;
 }
 a:hover {
   color: #cfccd0; 
@@ -49,6 +52,7 @@ a:hover {
 }
 .tableContainer {
   display: table;
+  width: 100%;
   margin-top: 60px;
 }
 .tableRow {
@@ -97,7 +101,8 @@ aside {
 footer {
   border-top: 2px solid #cfccd0;
   margin-bottom: 60px;
-  width: 980px;
+  width: 100%;
+  max-width: 980px;
 }
 #footer-text {
   text-align: center;
@@ -167,3 +172,55 @@ strong,
   color: #676664;
 }
 
+/* Small screens */
+img {
+  max-width: 100%;
+  height: auto;
+}
+#video iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+@media (max-width: 700px) {
+  #header {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+  #headline {
+    font-size: 36px;
+    padding-bottom: 30px;
+  }
+  .navigation {
+    width: auto;
+    padding: 0 12px;
+  }
+  .tableContainer {
+    margin-top: 30px;
+    width: 100%;
+  }
+  #quote,
+  aside {
+    float: none;
+  }
+  #kudo {
+    width: auto;
+    max-width: 100%;
+  }
+  aside {
+    padding-top: 20px;
+  }
+  #email {
+    width: 55%;
+    box-sizing: border-box;
+  }
+  #content {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+  #video {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+}
