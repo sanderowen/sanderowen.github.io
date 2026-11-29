@@ -67,6 +67,7 @@ a:hover {
 }
 aside {
   float: right;
+  margin-top: -7px;
 }
 #sub-header {
   padding-top: 30px;
@@ -82,13 +83,25 @@ aside {
   font-weight: bold;
 }
 #email {
+  box-sizing: border-box;
   border: 2px solid #cfccd0;
   width: 185px;
-  height: 20px;
+  height: 34px;
+  padding: 0 8px;
+  vertical-align: middle;
 }
 #subscribe {
+  box-sizing: border-box;
   border: none;
-  background-color: #cfccd0; 
+  background-color: #cfccd0;
+  height: 34px;
+  padding: 0 14px;
+  margin-left: 4px;
+  vertical-align: middle;
+  cursor: pointer;
+}
+#subscribe:hover {
+  color: black;
 }
 #content {
   padding-bottom: 60px;
@@ -208,12 +221,26 @@ img {
     width: auto;
     max-width: 100%;
   }
+  #sub-header {
+    padding-bottom: 20px;
+  }
   aside {
+    margin-top: 0;
     padding-top: 20px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #cfccd0;
+  }
+  aside form {
+    display: flex;
+    gap: 8px;
   }
   #email {
-    width: 55%;
-    box-sizing: border-box;
+    flex: 1;
+    min-width: 0;
+    width: auto;
+  }
+  #subscribe {
+    margin-left: 0;
   }
   #content {
     padding-top: 30px;
