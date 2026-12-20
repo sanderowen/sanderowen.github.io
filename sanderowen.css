@@ -116,9 +116,16 @@ footer {
   margin-bottom: 60px;
   width: 100%;
   max-width: 980px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
 }
 #footer-text {
-  text-align: center;
+  text-align: left;
+  padding-top: 30px;
+}
+#footer-privacy {
+  text-align: right;
   padding-top: 30px;
 }
 .image {
