@@ -1,0 +1,33 @@
+ARTICLES: HOW TO
+
+Double-click "Articles.command" in this folder and choose:
+
+  1  Write a new article   (asks for a title, then opens the file to write in)
+  2  Publish               (shows a preview first, and asks before going live)
+
+To fix a published article, edit its .md file here, save, and choose Publish.
+Nothing goes online until you answer yes to the preview.
+
+
+AT THE TOP OF EACH ARTICLE
+
+  Title:    Shown on the page. You can change it whenever you like.
+  Date:     Year-month-day.
+  Summary:  One sentence for the article list. Optional.
+
+
+FORMATTING
+
+  Leave an empty line between paragraphs.
+
+  ## A subheading
+  *italic*   **bold**
+  [text of the link](https://example.com)
+  - a bullet point
+  1. a numbered point
+  > a quotation
+
+  Picture: put the file in the website's "images" folder, then write
+  ![Description of the picture](photo.jpg)
+
+  YouTube video: paste its address on a line of its own.
