@@ -259,7 +259,7 @@ img {
   }
 }
 
-/* Articles */
+/* Articles (the bio uses the same text style) */
 .article,
 .article-list {
   max-width: 680px;
@@ -283,6 +283,9 @@ img {
   margin-top: 30px;
   font-size: 17px;
   line-height: 27px;
+}
+.article-body:first-child {
+  margin-top: 0;
 }
 .article-body p,
 .article-body ul,
